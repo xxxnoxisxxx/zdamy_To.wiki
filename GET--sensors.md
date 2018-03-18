@@ -15,15 +15,15 @@ GET https://monitor_hostname/sensors
 
 ### Example Response
 ```
-[
-	{
-		"id": 1,
-		"type": "CPU"
-	},
-	{
-		"id": 2,
-                "type": "MEMORY"
-	}
+[  
+   {  
+      "id":1,
+      "type":"CPU"
+   },
+   {  
+      "id":2,
+      "type":"MEMORY"
+   }
 ]
 ```
 

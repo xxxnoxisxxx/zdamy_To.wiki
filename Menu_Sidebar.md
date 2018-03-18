@@ -1,6 +1,6 @@
 **Wiki**
 * [Home](https://github.com/xxxnoxisxxx/zdamy_To/wiki)
-* [Wskazówki od prowadzącego](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Przydatne-narz%C4%99dzia)
+* [Wskazówki od prowadzącego](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Wskaz%C3%B3wki-od-prowadz%C4%85cego)
 * [Materiały od prowadzącego](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Materia%C5%82y-od-prowadz%C4%85cego)
 * [Zastosowanie usług REST](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Zastosowanie-us%C5%82ug-REST)
 * [Wymagania szczegółowe projektu](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Wymagania-szczeg%C3%B3%C5%82owe-projektu)

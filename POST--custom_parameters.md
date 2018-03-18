@@ -23,7 +23,6 @@ POST https://monitor_hostname/custom_parameters
 
 ### Example Response
 ```
-Formatted JSON Data
 {  
    "id":1,
    "sensor_id":"1",

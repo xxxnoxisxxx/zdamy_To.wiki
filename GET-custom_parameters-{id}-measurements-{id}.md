@@ -15,10 +15,10 @@ GET https://monitor_hostname/custom_parameters/1/measurements/1
 
 ### Example Response
 ```
-{
-	"id": 1,
-	"value": "10",
-	"timestamp": "1521377614"
+{  
+   "id":1,
+   "value":"10",
+   "timestamp":"1521377614"
 }
 ```
 

@@ -1,6 +1,12 @@
-[Wstępny zarys](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Wst%C4%99pny-zarys)
+**Wiki**
+* [Home](https://github.com/xxxnoxisxxx/zdamy_To/wiki)
+* [Wstępny zarys](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Wst%C4%99pny-zarys)
 
-REST API:
+**GUI**
+* [GUI](https://github.com/xxxnoxisxxx/zdamy_To/wiki/2018_03_17-GUI)
+
+
+**REST API**
 * [GET /sensors](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--sensors)
 * [GET /sensors/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--sensors-%7Bid%7D)
 * [GET /sensors/{id}/measurements](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--sensors-%7Bid%7D-measurements)

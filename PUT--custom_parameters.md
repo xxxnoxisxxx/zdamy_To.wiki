@@ -14,21 +14,21 @@ None
 PUT https://monitor_hostname/custom_parameters
 
 ```
-{
-	"id": 1,
-	"sensor_id": "1",
-	"type": "mean",
-        "period": "5m"
+{  
+   "id":1,
+   "sensor_id":"1",
+   "type":"mean",
+   "period":"5m"
 }
 ```
 
 ### Example Response
 ```
-{
-	"id": 1,
-	"sensor_id": "1",
-	"type": "mean",
-        "period": "5m"
+{  
+   "id":1,
+   "sensor_id":"1",
+   "type":"mean",
+   "period":"5m"
 }
 ```
 

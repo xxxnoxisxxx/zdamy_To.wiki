@@ -14,11 +14,13 @@ None
 GET https://monitor_hostname/custom_parameters/1
 
 ### Example Response
-`{
+```
+{
 	"id": 1,
 	"sensor_id": "1",
 	"type": "mean",
    	"period": "5m"
-}`
+}
+```
 
 

@@ -1,4 +1,4 @@
-# Dokumentownie API - wskazówki od prowadzącego
+# Dokumentownie API
 [REST API Twitter](https://dev.twitter.com/rest/public)
 
 [GET](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-retweets-id)

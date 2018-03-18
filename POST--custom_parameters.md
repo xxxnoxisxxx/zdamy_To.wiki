@@ -15,7 +15,7 @@ POST https://monitor_hostname/custom_parameters
 
 `{
 	"sensor_id": "1",
-	"type": "mean"
+	"type": "mean",
         "period": "5m"
 }`
 
@@ -23,7 +23,7 @@ POST https://monitor_hostname/custom_parameters
 `{
 	"id": 1,
 	"sensor_id": "1",
-	"type": "mean"
+	"type": "mean",
         "period": "5m"
 }`
 

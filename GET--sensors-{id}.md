@@ -15,9 +15,9 @@ GET https://monitor_hostname/sensors
 
 ### Example Response
 ```
-{
-	"id": 1,
-	"type": "CPU"
+{  
+   "id":1,
+   "type":"CPU"
 }
 ```
 

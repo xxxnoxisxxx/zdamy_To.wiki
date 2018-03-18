@@ -6,7 +6,7 @@
 * [Wymagania szczegółowe projektu](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Wymagania-szczeg%C3%B3%C5%82owe-projektu)
 
 **Minutes of Meeting**
-* [14.03.18 Wstępny zarys](https://github.com/xxxnoxisxxx/zdamy_To/wiki/2018_03_14-MoM-%7C-Wst%C4%99pny-zarys)
+* [14.03.18 Wstępny zarys](https://github.com/xxxnoxisxxx/zdamy_To/wiki/14.03.18-Wst%C4%99pny-zarys)
 * [20.03.18 Przegląd API/GUI Draft](https://github.com/xxxnoxisxxx/zdamy_To/wiki/20.03.18-Przegl%C4%85d-API-GUI-Draft)
 
 **GUI**

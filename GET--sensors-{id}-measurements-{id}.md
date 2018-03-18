@@ -14,10 +14,12 @@ none
 GET https://monitor_hostname/sensors/1/measurements/1
 
 ### Example Response
-`{
+```
+{
 	"id": 1,
 	"value": "10",
 	"timestamp": "1521377614"
-}`
+}
+```
 
 

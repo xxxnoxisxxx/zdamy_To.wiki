@@ -1,6 +1,6 @@
 **Wiki**
 * [Home](https://github.com/xxxnoxisxxx/zdamy_To/wiki)
-* [Wstępny zarys](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Wst%C4%99pny-zarys)
+* [Wstępny zarys](https://github.com/xxxnoxisxxx/zdamy_To/wiki/2018_03_14-MoM-%7C-Wst%C4%99pny-zarys)
 
 **GUI**
 * [GUI](https://github.com/xxxnoxisxxx/zdamy_To/wiki/2018_03_17-GUI)

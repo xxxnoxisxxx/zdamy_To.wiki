@@ -1,4 +1,13 @@
 # Krótki opis projektu
+## Lista uczestników
+1. Paweł Najuch
+2. Piotr Jędrzejowski
+3. Piotr Ponichtera
+4. Katarzyna Szydłowska
+5. Konrad Wadas
+6. Kamil Bajdo
+7. Kamil Madej
+8. Sebastian Kałużny
 ## SENSOR
 * Platformy Windows/Linux
 * Ilość sensorów N - zależna od ilości komputerów, które chcemy podpiąć
@@ -14,9 +23,9 @@
 * Odpowiada na żądanie klienta
 * Konfigurowalna liczba klientów
 * Monitory będą znajdować się na jakieś platformie np. Heroku
-## BAZA Danych
+## BAZA DANYCH
 Lokalna albo rozwiązanie z chmury
-## Klient
+## KLIENT
 * Aplikacja
 * Dwa rodzaje klientów
 * Będzie znajdował się na którejś z dostępnych platfrom IBM, Google, Azure, Amazon

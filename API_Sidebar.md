@@ -1,6 +1,6 @@
 **Wiki**
 * [Home](https://github.com/xxxnoxisxxx/zdamy_To/wiki)
-* [Przydatne narzędzia] (https://github.com/xxxnoxisxxx/zdamy_To/wiki/Przydatne-narz%C4%99dzia)
+* [Przydatne narzędzia](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Przydatne-narz%C4%99dzia)
 
 **Minutes of Meeting**
 * [14.03.18 Wstępny zarys](https://github.com/xxxnoxisxxx/zdamy_To/wiki/2018_03_14-MoM-%7C-Wst%C4%99pny-zarys)

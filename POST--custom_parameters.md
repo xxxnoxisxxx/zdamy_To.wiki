@@ -14,20 +14,21 @@ None
 POST https://monitor_hostname/custom_parameters
 
 ```
-{
-	"sensor_id": "1",
-	"type": "mean",
-        "period": "5m"
+{  
+   "sensor_id":"1",
+   "type":"mean",
+   "period":"5m"
 }
 ```
 
 ### Example Response
 ```
-{
-	"id": 1,
-	"sensor_id": "1",
-	"type": "mean",
-        "period": "5m"
+Formatted JSON Data
+{  
+   "id":1,
+   "sensor_id":"1",
+   "type":"mean",
+   "period":"5m"
 }
 ```
 

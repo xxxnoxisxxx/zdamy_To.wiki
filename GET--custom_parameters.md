@@ -15,7 +15,6 @@ GET https://monitor_hostname/custom_parameters?sensor=1
 
 ### Example Response
 ```
-Formatted JSON Data
 [  
    {  
       "id":1,

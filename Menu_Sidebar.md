@@ -1,7 +1,7 @@
 **Wiki**
 * [Home](https://github.com/xxxnoxisxxx/zdamy_To/wiki)
 * [Wskazówki od prowadzącego](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Przydatne-narz%C4%99dzia)
-* [Zastosowanie usług REST] (https://github.com/xxxnoxisxxx/zdamy_To/wiki/Zastosowanie-us%C5%82ug-REST)
+* [Zastosowanie usług REST](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Zastosowanie-us%C5%82ug-REST)
 
 **Minutes of Meeting**
 * [14.03.18 Wstępny zarys](https://github.com/xxxnoxisxxx/zdamy_To/wiki/2018_03_14-MoM-%7C-Wst%C4%99pny-zarys)

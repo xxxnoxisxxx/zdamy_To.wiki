@@ -14,11 +14,19 @@ http://host_address/custom_parameters/
 GET https://monitor_hostname/custom_parameters?sensor=1
 
 ### Example Response
-`{
-	"id": 1,
-	"sensor_id": "1",
-	"type": "mean",
-        "period": "5m"
-}`
+`[
+	{
+		"id": 1,
+		"sensor_id": "1",
+		"type": "mean",
+   	        "period": "5m"
+	},
+	{
+		"id": 1,
+		"sensor_id": "1",
+		"type": "mean",
+   	        "period": "1m"
+	}
+]`
 
 

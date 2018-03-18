@@ -1,8 +1,10 @@
 # Dokumentownie API - wskazówki od prowadzącego
-* REST API Twitter 
+REST API Twitter 
 [GET](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-retweets-id)
+
 > Proszę zwrócić uwagę jak udokumentowane są różne parametry 'query' (występujące w URI po znaku zapytania).
 [POST](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/post-account-settings )
+
 > UWAGA - to API jest bardzo dobre, ale nie w pełni REST-owe, np. używa się URI oznaczające operacje. Również stosuje się przesyłanie danych do POST-a przez URI. Proszę tak nie robić. Zamiast tego wszystkie dane POST-a powinny być przesyłane w treści wiadomości (body).
 
 > Z innych materiałów pomocniczych o projektowaniu API REST-owych polecam:

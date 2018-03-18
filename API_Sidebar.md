@@ -1,0 +1,15 @@
+[Wstępny zarys](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Wst%C4%99pny-zarys)
+
+REST API:
+* [GET /parameters](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--sensors)
+* [GET /parameters/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--sensors-%7Bid%7D)
+* [GET /parameters/{id}/measurements](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--sensors-%7Bid%7D-measurements)
+* [GET /parameters/{id}/measurements/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--sensors-%7Bid%7D-measurements-%7Bid%7D)
+* [GET /custom_parameters](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--custom_parameters)
+* [POST /custom_parameters](https://github.com/xxxnoxisxxx/zdamy_To/wiki/POST--custom_parameters)
+* [PUT /custom_parameters](https://github.com/xxxnoxisxxx/zdamy_To/wiki/PUT--custom_parameters)
+* [GET  /custom_parameters/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET---custom_parameters-%7Bid%7D)
+* [DELETE /custom_parameters/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/DELETE--custom_parameters-%7Bid%7D)
+* [GET /parameters/{id}/measurements](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET-custom_parameters-%7Bid%7D-measurements)
+* [GET /parameters/{id}/measurements/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET-custom_parameters-%7Bid%7D-measurements-%7Bid%7D)
+

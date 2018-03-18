@@ -17,7 +17,7 @@ GET https://monitor_hostname/custom_parameters?sensor=1
 `{
 	"id": 1,
 	"sensor_id": "1",
-	"type": "mean"
+	"type": "mean",
         "period": "5m"
 }`
 

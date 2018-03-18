@@ -15,7 +15,8 @@ http://host_address/custom_parameters /{id}/measurements
 GET https://monitor_hostname/custom_parameters /1/measurements?count=100,since=1521377614
 
 ### Example Response
-`[
+```
+[
 	{
 		"id": 1,
 		"value": "10",
@@ -26,6 +27,7 @@ GET https://monitor_hostname/custom_parameters /1/measurements?count=100,since=1
 		"value": "11",
 		"timestamp": "1521377615"
 	},
-]`
+]
+```
 
 

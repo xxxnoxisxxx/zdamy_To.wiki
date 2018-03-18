@@ -4,6 +4,7 @@
 * [Materiały od prowadzącego](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Materia%C5%82y-od-prowadz%C4%85cego)
 * [Zastosowanie usług REST](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Zastosowanie-us%C5%82ug-REST)
 * [Wymagania szczegółowe projektu](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Wymagania-szczeg%C3%B3%C5%82owe-projektu)
+* [Przydatne technologie, narzędzia, biblioteki, frameworki](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Przydatne-technologie,-narz%C4%99dzia,-biblioteki,-frameworki)
 
 **Minutes of Meeting**
 * [14.03.18 Wstępny zarys](https://github.com/xxxnoxisxxx/zdamy_To/wiki/14.03.18-Wst%C4%99pny-zarys)

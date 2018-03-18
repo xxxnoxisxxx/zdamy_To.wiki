@@ -14,7 +14,7 @@ None
 GET https://monitor_hostname/sensors
 
 ### Example Response
-`[
+```[
 	{
 		"id": 1,
 		"type": "CPU"
@@ -23,5 +23,5 @@ GET https://monitor_hostname/sensors
 		"id": 2,
                 "type": "MEMORY"
 	}
-]`
+]```
 

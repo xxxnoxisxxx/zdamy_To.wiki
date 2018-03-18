@@ -11,7 +11,7 @@ http://host_address/custom_parameters/
 None
 
 ### Example Request
-POST https://monitor_hostname/custom_parameters?sensor=1
+POST https://monitor_hostname/custom_parameters
 
 `{
 	"sensor_id": "1",

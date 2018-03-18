@@ -9,7 +9,7 @@
 * [20.03.18 Przegląd API/GUI Draft](https://github.com/xxxnoxisxxx/zdamy_To/wiki/20.03.18-Przegl%C4%85d-API-GUI-Draft)
 
 **GUI**
-* [GUI](https://github.com/xxxnoxisxxx/zdamy_To/wiki/2018_03_17-GUI)
+* [GUI](https://github.com/xxxnoxisxxx/zdamy_To/wiki/17.03.18-GUI)
 
 
 **REST API**

@@ -1,4 +1,4 @@
-Returns all the sensors connected to the monitor. 
+Returns all the hosts connected to the monitor. 
 
 ### Resource URL
 http://host_address/hosts/

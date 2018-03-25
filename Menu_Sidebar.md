@@ -15,15 +15,12 @@
 
 
 **REST API**
-* [GET /sensors](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--sensors)
-* [GET /sensors/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--sensors-%7Bid%7D)
-* [GET /sensors/{id}/measurements](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--sensors-%7Bid%7D-measurements)
-* [GET /sensors/{id}/measurements/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--sensors-%7Bid%7D-measurements-%7Bid%7D)
-* [GET /custom_parameters](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--custom_parameters)
-* [POST /custom_parameters](https://github.com/xxxnoxisxxx/zdamy_To/wiki/POST--custom_parameters)
-* [PUT /custom_parameters](https://github.com/xxxnoxisxxx/zdamy_To/wiki/PUT--custom_parameters)
-* [GET  /custom_parameters/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET---custom_parameters-%7Bid%7D)
-* [DELETE /custom_parameters/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/DELETE--custom_parameters-%7Bid%7D)
-* [GET /custom_parameters/{id}/measurements](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET-custom_parameters-%7Bid%7D-measurements)
-* [GET /custom_parameters/{id}/measurements/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET-custom_parameters-%7Bid%7D-measurements-%7Bid%7D)
+* [GET /hosts](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--hosts)
+* [GET /hosts/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--hosts-%7Bid%7D)
+* [GET /hosts/{id}/metrics](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--hosts-%7Bid%7D-metrics)
+* [GET /hosts/{id}/metrics/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--hosts-%7Bid%7D-metrics-%7Bid%7D)
+* [GET /hosts/{id}/metrics/{id}/measurements](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET-custom_parameters-%7Bid%7D-measurements)
 
+* [POST /hosts/{id}/metrics](https://github.com/xxxnoxisxxx/zdamy_To/wiki/POST--hosts-%7Bid%7D-metrics)
+* [PUT /hosts/{id}/metrics](https://github.com/xxxnoxisxxx/zdamy_To/wiki/PUT--hosts-%7Bid%7D-metrics)
+* [DELETE /hosts/{id}/metrics/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/DELETE--hosts-%7Bid%7D-metrics-%7Bid%7D)

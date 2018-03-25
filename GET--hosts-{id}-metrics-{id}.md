@@ -1,7 +1,7 @@
 Returns  metric requested by the id. 
 
 ### Resource URL
-http://host_address/custom_parameters/{id}
+http://host_address/hosts/{id}/metrics/{id}
 
 ### Resource Information
 * Response formats	**JSON**
@@ -11,7 +11,7 @@ http://host_address/custom_parameters/{id}
 None
 
 ### Example Request
-GET https://monitor_hostname/hosts/{id}/metrics/{id}
+GET https://monitor_hostname/hosts/1/metrics/1
 
 ### Example Response
 ```

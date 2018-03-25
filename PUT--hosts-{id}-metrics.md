@@ -1,7 +1,7 @@
-Edit existing custom parameter or add new.
+Edit existing custom parameter or add new. Attempting to edit a parameter that is non custom will result with client error.
 
 ### Resource URL
-http://host_address/custom_parameters/
+http://host_address/hosts/{id}/metrics/
 
 ### Resource Information
 * Response formats	**JSON**
@@ -11,12 +11,12 @@ http://host_address/custom_parameters/
 None
 
 ### Example Request
-PUT https://monitor_hostname/custom_parameters
+PUT https://monitor_hostname/hosts/{id}/metrics/
 
 ```
 {  
    "id":1,
-   "sensor_id":"1",
+   "metric_id":"1",
    "type":"mean",
    "period":"5m"
 }
@@ -26,7 +26,8 @@ PUT https://monitor_hostname/custom_parameters
 ```
 {  
    "id":1,
-   "sensor_id":"1",
+   "metric_id":"1",
+   "is_custom":"true",
    "type":"mean",
    "period":"5m"
 }

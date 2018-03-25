@@ -1,7 +1,7 @@
-Returns the sensor with corresponding id. 
+Returns the host with corresponding id. 
 
 ### Resource URL
-http://host_address/sensors/{id}
+http://host_address/hosts/{id}
 
 ### Resource Information
 * Response formats	**JSON**
@@ -11,13 +11,13 @@ http://host_address/sensors/{id}
 None
 
 ### Example Request
-GET https://monitor_hostname/sensors
+GET https://monitor_hostname/hosts
 
 ### Example Response
 ```
 {  
    "id":1,
-   "type":"CPU"
+   "ip":"192.168.0.1"
 }
 ```
 

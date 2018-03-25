@@ -1,4 +1,4 @@
-Add new custom metric. Attempting to edit a parameter that is non custom will result with client error.
+Add new custom metric.
 
 ### Resource URL
 http://host_address/hosts/{id}/metrics
@@ -15,8 +15,7 @@ POST https://monitor_hostname/hosts/{id}/metrics
 
 ```
  {  
-      "id":1,
-      "is_custom":"true",
+      "metric_id": 1,
       "type":"mean",
       "period":"5m"
  }
@@ -26,6 +25,7 @@ POST https://monitor_hostname/hosts/{id}/metrics
 ```
  {  
       "id":1,
+      "metric_id": 1,
       "is_custom":"true",
       "type":"mean",
       "period":"5m"

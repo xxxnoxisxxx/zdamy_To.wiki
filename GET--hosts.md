@@ -1,7 +1,7 @@
 Returns all the sensors connected to the monitor. 
 
 ### Resource URL
-http://host_address/sensors/
+http://host_address/hosts/
 
 ### Resource Information
 * Response formats	**JSON**
@@ -11,18 +11,18 @@ http://host_address/sensors/
 None
 
 ### Example Request
-GET https://monitor_hostname/sensors
+GET https://monitor_hostname/hosts
 
 ### Example Response
 ```
 [  
    {  
       "id":1,
-      "type":"CPU"
+      "ip":"192.168.0.1"
    },
    {  
       "id":2,
-      "type":"MEMORY"
+      "ip":"192.168.0.2"
    }
 ]
 ```

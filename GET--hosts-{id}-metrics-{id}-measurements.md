@@ -1,7 +1,7 @@
-Returns the last 20 measurements from a sensor unless requested otherwise. 
+Returns the last 20 measurements from a metric unless requested otherwise. 
 
 ### Resource URL
-http://host_address/sensors/{id}/measurements
+http://host_address/hosts/{id}/metrics/{id}/measurements
 
 ### Resource Information
 * Response formats	**JSON**

@@ -1,4 +1,4 @@
-Add new custom metric.
+Add new custom metric. Attempting to edit a parameter that is non custom will result with client error.
 
 ### Resource URL
 http://host_address/hosts/{id}/metrics

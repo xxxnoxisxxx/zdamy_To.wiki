@@ -19,7 +19,7 @@
 * [GET /hosts/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--hosts-%7Bid%7D)
 * [GET /hosts/{id}/metrics](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--hosts-%7Bid%7D-metrics)
 * [GET /hosts/{id}/metrics/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--hosts-%7Bid%7D-metrics-%7Bid%7D)
-* [GET /hosts/{id}/metrics/{id}/measurements](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET-custom_parameters-%7Bid%7D-measurements)
+* [GET /hosts/{id}/metrics/{id}/measurements](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--hosts-%7Bid%7D-metrics-%7Bid%7D-measurements)
 
 * [POST /hosts/{id}/metrics](https://github.com/xxxnoxisxxx/zdamy_To/wiki/POST--hosts-%7Bid%7D-metrics)
 * [PUT /hosts/{id}/metrics](https://github.com/xxxnoxisxxx/zdamy_To/wiki/PUT--hosts-%7Bid%7D-metrics)

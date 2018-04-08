@@ -18,13 +18,11 @@ GET https://monitor_hostname/hosts/1/metrics
 [  
    {  
       "id":1,
-      "is_custom":"true",
       "type":"mean",
       "period":"5m"
    },
    {  
       "id":2,
-      "is_custom":"false",
       "type":"CPU"
    }
 ]

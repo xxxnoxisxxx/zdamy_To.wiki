@@ -1,0 +1,1 @@
+(08.04.2018) API zaimplementowane (bez custom measurementów)

@@ -27,4 +27,4 @@
 * [PUT /hosts/{id}/metrics](https://github.com/xxxnoxisxxx/zdamy_To/wiki/PUT--hosts-%7Bid%7D-metrics)
 * [DELETE /hosts/{id}/metrics/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/DELETE--hosts-%7Bid%7D-metrics-%7Bid%7D)
 ##
-* [Moniotor implementation progress](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Moniotor-implementation-progress)
+* [Monitor implementation progress](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Monitor-implementation-progress)

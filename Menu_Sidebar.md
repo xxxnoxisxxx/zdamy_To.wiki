@@ -15,7 +15,8 @@
 * [08.04.18 Repozytorium i kilka wstępnych uwag](https://github.com/xxxnoxisxxx/zdamy_To/wiki/%5B08.04.18%5D-Repozytorium-i-kilka-wst%C4%99pnych-uwag)
 
 **Projekt GUI**
-* [GUI](https://github.com/xxxnoxisxxx/zdamy_To/wiki/17.03.18-GUI)
+* [Draft GUI](https://github.com/xxxnoxisxxx/zdamy_To/wiki/17.03.18-GUI)
+* [Final GUI KM1](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Final-GUI-KM1)
 
 **Projekt REST API**
 * [GET /hosts](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--hosts)

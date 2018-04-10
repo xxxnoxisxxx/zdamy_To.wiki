@@ -8,6 +8,7 @@
 
 ## Minutes of Meeting
 * [14.03.18 Wstępny zarys](https://github.com/xxxnoxisxxx/zdamy_To/wiki/14.03.18-Wst%C4%99pny-zarys)
+* [10.04.18 Podsumowanie przed KM1](https://github.com/xxxnoxisxxx/zdamy_To/wiki/%5B10.04.18%5D-Podsumowanie-przed-KM1)
 
 ## Dokumentacja
 

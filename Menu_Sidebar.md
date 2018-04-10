@@ -26,5 +26,11 @@
 * [POST /hosts/{id}/metrics](https://github.com/xxxnoxisxxx/zdamy_To/wiki/POST--hosts-%7Bid%7D-metrics)
 * [PUT /hosts/{id}/metrics](https://github.com/xxxnoxisxxx/zdamy_To/wiki/PUT--hosts-%7Bid%7D-metrics)
 * [DELETE /hosts/{id}/metrics/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/DELETE--hosts-%7Bid%7D-metrics-%7Bid%7D)
-##
+
+**Opis Sensora**
+
+**Opis Monitora**
 * [Monitor implementation progress](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Monitor-implementation-progress)
+
+**Opis klienta**
+

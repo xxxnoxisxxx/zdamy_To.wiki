@@ -30,6 +30,7 @@
 * [DELETE /hosts/{id}/metrics/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/DELETE--hosts-%7Bid%7D-metrics-%7Bid%7D)
 
 **Opis Sensora**
+* [10.04.18 Pomysł na konfigurację Sensora i jego połączenie z Monitorem](https://github.com/xxxnoxisxxx/zdamy_To/wiki/10.04.18-Pomys%C5%82-na-konfiguracj%C4%99-Sensora-i-jego-po%C5%82%C4%85czenie-z-Monitorem)
 
 **Opis Monitora**
 * [Monitor implementation progress](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Monitor-implementation-progress)

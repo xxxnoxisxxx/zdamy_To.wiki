@@ -33,5 +33,5 @@
 **Opis Monitora**
 * [Monitor implementation progress](https://github.com/xxxnoxisxxx/zdamy_To/wiki/Monitor-implementation-progress)
 
-**Opis klienta**
+**Opis Klienta**
 

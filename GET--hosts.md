@@ -17,12 +17,22 @@ GET https://monitor_hostname/hosts
 ```
 [  
    {  
-      "id":1,
+      "id": 1
       "ip":"192.168.0.1"
+      "mac": "00:0A:E6:3E:FD:E1"
+      "name": "host1"
+      "cpu":"Intel Core i3 7300"
+      "memory": "8G"
+      
    },
    {  
-      "id":2,
+      "id": 2
       "ip":"192.168.0.2"
+      "mac": "00:0A:E6:3E:FD:E2"
+      "name": "host2"
+      "cpu":"Intel Core i3 7300"
+      "memory": "32G"
+      
    }
 ]
 ```

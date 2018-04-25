@@ -1,4 +1,4 @@
-Add new custom metric.
+Add new metric.
 
 ### Resource URL
 http://host_address/hosts/{id}/metrics

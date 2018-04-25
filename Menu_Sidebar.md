@@ -21,10 +21,12 @@
 
 **Projekt REST API**
 * [GET /hosts](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--hosts)
+* [POST /hosts](https://github.com/xxxnoxisxxx/zdamy_To/wiki/POST--hosts)
 * [GET /hosts/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--hosts-%7Bid%7D)
 * [GET /hosts/{id}/metrics](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--hosts-%7Bid%7D-metrics)
 * [GET /hosts/{id}/metrics/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--hosts-%7Bid%7D-metrics-%7Bid%7D)
 * [GET /hosts/{id}/metrics/{id}/measurements](https://github.com/xxxnoxisxxx/zdamy_To/wiki/GET--hosts-%7Bid%7D-metrics-%7Bid%7D-measurements)
+* [POST /hosts/{id}/metrics/{id}/measurements](https://github.com/xxxnoxisxxx/zdamy_To/wiki/POST--hosts-%7Bid%7D-metrics-%7Bid%7D-measurements)
 * [POST /hosts/{id}/metrics](https://github.com/xxxnoxisxxx/zdamy_To/wiki/POST--hosts-%7Bid%7D-metrics)
 * [PUT /hosts/{id}/metrics](https://github.com/xxxnoxisxxx/zdamy_To/wiki/PUT--hosts-%7Bid%7D-metrics)
 * [DELETE /hosts/{id}/metrics/{id}](https://github.com/xxxnoxisxxx/zdamy_To/wiki/DELETE--hosts-%7Bid%7D-metrics-%7Bid%7D)

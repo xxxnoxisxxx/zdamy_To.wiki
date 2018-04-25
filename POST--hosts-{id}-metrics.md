@@ -17,7 +17,7 @@ POST https://monitor_hostname/hosts/{id}/metrics
  {  
       "metric_id": 1,
       "type":"mean",
-      "period":"5m"
+      "period_seconds":"300"
  }
 ```
 

@@ -16,14 +16,19 @@ GET https://monitor_hostname/hosts/1/metrics
 ### Example Response
 ```
 [  
-   {  
+    {  
       "id":1,
+      "metric_id": 2,
+      "is_custom":"true",
       "type":"mean",
-      "period":"5m"
+      "period_seconds":"300"
    },
    {  
       "id":2,
-      "type":"CPU"
+      "metric_id": 0,
+      "is_custom":"false",
+      "type":"CPU",
+      "period_seconds":"60"
    }
 ]
 ```

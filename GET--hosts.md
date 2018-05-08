@@ -8,7 +8,7 @@ http://host_address/hosts/
 * Requires authentication?	**Yes**
 
 ### Parameters
-None
+* namepattern=string - all hosts containing this string in name will be returned
 
 ### Example Request
 GET https://monitor_hostname/hosts

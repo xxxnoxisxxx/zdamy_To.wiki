@@ -2,13 +2,13 @@
 1. Klient ma możliwość pobrania z Monitora listy wszystkich monitorowanych zasobów i dostarczanych dla nich
 pomiarów.
 
-_**Dodać dodatkową zakładkę i w nie tabele z hostami i dostępnymi dla nich zasobami na podsumowanie?**_
+_**Dodać dodatkową zakładkę i w nie tabele z hostami i dostępnymi dla nich zasobami na podsumowanie?**_ #Jedrzej: aktualnie na przycisku jest pobieranie 100 measurementow z wszystkich metryk kazdego hosta w postaci JSONa, tak zostawiam
 
 2. Klient może przeszukiwać Monitor przy pomocy zapytań:
     * wyszukiwać monitorowane zasoby spełniające określone kryteria, np. "wszystkie hosty, mają w nazwie ciąg
 ‘zeus’".
 
-_**Dodać więcej parametrów zapytania a nie tylko nazwe hosta? Np. wyszukać które mają daną metrykę**_
+_**Dodać więcej parametrów zapytania a nie tylko nazwe hosta? Np. wyszukać które mają daną metrykę**_ #Jedrzej: o ile wiem to juz zalatwione przez Kamila B.
 
 3. Pomiary proste (dostarczane bezpośrednio przez sensory) powinny być udostępniane przez Monitor jako lista
 wartości. Domyślnie zwracana jest lista kilku ostatnich pomiarów. 

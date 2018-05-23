@@ -50,6 +50,6 @@ Uwaga: Proponuje również zostawić aktualną implementacje obsługującą {ID}
 ### WebServer
 * Sprawdzić czy dla załączonego Template są zaincludowane dobre biblioteki - zdawało mi się, że ktoś dał szablon Boostrap 4, a biblioteki z Boostrap 3 #DoneByJedrzej
 * Dodać plugin DataTable https://datatables.net/examples/styling/bootstrap4 -> Tutaj wrzucam przykładowy HTML https://pastebin.com/sYAidCmr dla https://ibb.co/fjpQfo #DoneByJedrzej
-* Dodać pole Name! Każdemu z monitorów przypiszemy nazwy i zamiast raw linków podpiąć name i po kliknięciu przekieruje do monitora 
-* Ostatnie 20 pomiary - dodać AJAX i np. co 5 sec pytać baze o nowe dane i je odświeżać, żeby było widać, że dwadzieścia ostatnich pomiarów
+* Dodać pole Name! Każdemu z monitorów przypiszemy nazwy i zamiast raw linków podpiąć name i po kliknięciu przekieruje do monitora #Zrobione acz zakomentowane bo nie dzialal cos makemigration+migrate na heroku
+* Ostatnie 20 pomiary - dodać AJAX i np. co 5 sec pytać baze o nowe dane i je odświeżać, żeby było widać, że dwadzieścia ostatnich pomiarów #DoneByJedrzej
 * Dodać na stronie nowe "miejsce/pole" w ktorym listują się akutalnie działające sensory (trzeba użyć AJAX, np. co 5 sekund sprawdzamy i listujemy które sensory były aktywne) - fajnie takie coś mieć, żeby pokazywało kiedy ostatnio odzywał się dany sensor :) #DoneByJedrzej

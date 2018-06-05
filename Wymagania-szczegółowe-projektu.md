@@ -29,7 +29,7 @@ Produkty:
 * Podręcznik instalacji.
 * Podręcznik użytkownika. 
 
-6. Klient ma możliwość stworzenia nowego pomiaru (złożonego) w Monitorze.
+6. Klient ma możliwość stworzenia nowego pomiaru (złożonego) w Monitorze. <--- do wzięcia (okazja) :D
     * Ograniczamy się do jednego typu pomiaru złożonego: agregacji przez obliczanie średniej ruchomej
     * Przykład: średnie obciążenie CPU z ostatnich 5 minut, obliczane co 1 minutę. (Długość ruchomego okna
 czasowego = 5 minut, częstotliwość obliczania = 1 minuta). 
@@ -37,19 +37,19 @@ czasowego = 5 minut, częstotliwość obliczania = 1 minuta).
 wartości).
     * Pomiar złożony można usuwać. 
 7. Systemie posiada mechanizm uwierzytelniania i autoryzacji użytkowników. Przykładowo, tylko użytkownik, który
-utworzył pomiar złożony może go usunąć.
+utworzył pomiar złożony może go usunąć. <--- Kamil
 8. Monitor ma zapisywać historię wszystkich pomiarów do bazy danych.
 9. W przeglądarce dodatkowo można:
-    * Podłączać się do wielu Monitorów.
-    * Definiować nowy pomiar złożony jako średnią ruchomą istniejącego pomiaru.
-    * Usuwać wcześniej zdefiniowany pomiar złożony.
-    * Uzyskiwać dostęp do historycznych pomiarów zgromadzonych w Archiwum
+    * Podłączać się do wielu Monitorów. <--- Jedrzej
+    * Definiować nowy pomiar złożony jako średnią ruchomą istniejącego pomiaru. <--- 6.
+    * Usuwać wcześniej zdefiniowany pomiar złożony. <--- 7. 6.
+    * Uzyskiwać dostęp do historycznych pomiarów zgromadzonych w Archiwum <--- Seba
         * Można tworzyć wykresy historycznych pomiarów z zadanego okresu czasu. (Wykresy te są
 statyczne, tj. nie odświeżają się tak jak wykresy pomiarów bieżących).
         * Na jednym wykresie można umieścić wiele pomiarów (oś X jest wspólna, osi Y jest kilka)
         * Z gotowego wykresu można importować dane na nim widoczne do formatu CSV.
 10. Ma być zaimplementowany klient automatyczny, tj. program, który działa podobnie jak komenda ‘top’: wypisuje
-i co pewien czas odświeża top 10 najbardziej obciążonych maszyn.
+i co pewien czas odświeża top 10 najbardziej obciążonych maszyn. <--- do wzięcia
     * Klient automatyczny może podłączyć się do kilku Monitorów jednocześnie.
     * Klient automatyczny musi uwzględniać zmiany, np. musi wykrywać dodanie nowych lub usunięcie
 istniejących maszyn z listy monitorowanych zasobów. 

@@ -43,7 +43,7 @@ utworzył pomiar złożony może go usunąć. **<--- Kamil**
     * Podłączać się do wielu Monitorów. **<--- Jedrzej**
     * Definiować nowy pomiar złożony jako średnią ruchomą istniejącego pomiaru. <--- 6.
     * Usuwać wcześniej zdefiniowany pomiar złożony. <--- 7. 6.
-    * Uzyskiwać dostęp do historycznych pomiarów zgromadzonych w Archiwum** <--- Seba**
+    * Uzyskiwać dostęp do historycznych pomiarów zgromadzonych w Archiwum ** <--- Seba**
         * Można tworzyć wykresy historycznych pomiarów z zadanego okresu czasu. (Wykresy te są
 statyczne, tj. nie odświeżają się tak jak wykresy pomiarów bieżących).
         * Na jednym wykresie można umieścić wiele pomiarów (oś X jest wspólna, osi Y jest kilka)

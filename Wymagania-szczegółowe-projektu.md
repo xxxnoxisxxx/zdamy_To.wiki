@@ -29,7 +29,7 @@ Produkty:
 * Podręcznik instalacji.
 * Podręcznik użytkownika. 
 
-6. Klient ma możliwość stworzenia nowego pomiaru (złożonego) w Monitorze. <--- do wzięcia (okazja) :D
+6. Klient ma możliwość stworzenia nowego pomiaru (złożonego) w Monitorze. **<--- Kamil M, Piotr P, Piotr J **:D
     * Ograniczamy się do jednego typu pomiaru złożonego: agregacji przez obliczanie średniej ruchomej
     * Przykład: średnie obciążenie CPU z ostatnich 5 minut, obliczane co 1 minutę. (Długość ruchomego okna
 czasowego = 5 minut, częstotliwość obliczania = 1 minuta). 

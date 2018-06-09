@@ -40,7 +40,7 @@ wartości).
 utworzył pomiar złożony może go usunąć. **<--- Kamil B**
 8. Monitor ma zapisywać historię wszystkich pomiarów do bazy danych. **<--- To już jest od samego początku chyba**
 9. W przeglądarce dodatkowo można:
-    * Podłączać się do wielu Monitorów. **<--- Jedrzej**
+    * Podłączać się do wielu Monitorów. **To już jest chyba**
     * Definiować nowy pomiar złożony jako średnią ruchomą istniejącego pomiaru. <--- 6.
     * Usuwać wcześniej zdefiniowany pomiar złożony. <--- 7. 6.
     * Uzyskiwać dostęp do historycznych pomiarów zgromadzonych w Archiwum **<--- Seba**

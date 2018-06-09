@@ -38,7 +38,7 @@ wartości).
     * Pomiar złożony można usuwać. 
 7. Systemie posiada mechanizm uwierzytelniania i autoryzacji użytkowników. Przykładowo, tylko użytkownik, który
 utworzył pomiar złożony może go usunąć. **<--- Kamil**
-8. Monitor ma zapisywać historię wszystkich pomiarów do bazy danych.
+8. Monitor ma zapisywać historię wszystkich pomiarów do bazy danych. **<--- To już jest od samego początku chyba**
 9. W przeglądarce dodatkowo można:
     * Podłączać się do wielu Monitorów. **<--- Jedrzej**
     * Definiować nowy pomiar złożony jako średnią ruchomą istniejącego pomiaru. <--- 6.
